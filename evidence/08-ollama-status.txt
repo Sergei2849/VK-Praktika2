@@ -1,0 +1,6 @@
+NAME                             IMAGE                          COMMAND                  SERVICE   CREATED          STATUS                   PORTS
+practice2-chekhov-rag-app-1      practice2-chekhov-rag-app      "sleep infinity"         app       7 minutes ago    Up 7 minutes             
+practice2-chekhov-rag-db-1       pgvector/pgvector:0.8.1-pg16   "docker-entrypoint.s…"   db        10 minutes ago   Up 9 minutes (healthy)   5432/tcp
+practice2-chekhov-rag-ollama-1   ollama/ollama:0.9.6            "/bin/ollama serve"      ollama    3 minutes ago    Up 3 minutes             11434/tcp
+NAME            ID              SIZE      MODIFIED           
+qwen2.5:1.5b    65ec06548149    986 MB    About a minute ago    

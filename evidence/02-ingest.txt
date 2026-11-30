@@ -1,0 +1,8 @@
+INDEX chekhov.pdf: 208 фрагментов
+INDEX equipment-policy.docx: 4 фрагментов
+TOTAL: 212 фрагментов в БД
+
+Повторный запуск
+SKIP chekhov.pdf: уже проиндексирован
+SKIP equipment-policy.docx: уже проиндексирован
+TOTAL: 212 фрагментов в БД

@@ -1,0 +1,60 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 647B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile:
+#2 transferring dockerfile: 226B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.12-slim
+#3 DONE 2.6s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 62B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 13.13kB done
+#5 DONE 0.0s
+
+#6 [1/5] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#6 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 done
+#6 DONE 0.0s
+
+#7 [3/5] COPY requirements.txt .
+#7 CACHED
+
+#8 [2/5] WORKDIR /app
+#8 CACHED
+
+#9 [4/5] RUN pip install --no-cache-dir -r requirements.txt
+#9 CACHED
+
+#10 [5/5] COPY *.py questions.json ./
+#10 DONE 0.0s
+
+#11 exporting to image
+#11 exporting layers 0.0s done
+#11 exporting manifest sha256:f3ae4c11ce8929168b58cda0700e98ca45fb76657308a7d1b0d353be7c6e95ee done
+#11 exporting config sha256:287c69824d8e92c243297d194f0b9446f8073dcf85021aae4ec9cf8b80f555a7 done
+#11 exporting attestation manifest sha256:db9965b99e54782aa35d030d107baf06a5a0dbf2e0d3db42f0294d32dd1c6c33 done
+#11 exporting manifest list sha256:0cd42ee90d65a34d6768c599bae026464926e49b1d9dbee7da9a4d2e25e8ea7b done
+#11 naming to docker.io/library/practice2-chekhov-rag-app:latest done
+#11 unpacking to docker.io/library/practice2-chekhov-rag-app:latest done
+#11 DONE 0.0s
+
+#12 resolving provenance for metadata file
+#12 DONE 0.0s
+ practice2-chekhov-rag-app  Built
+ Container practice2-chekhov-rag-db-1  Running
+ Container practice2-chekhov-rag-app-1  Recreate
+ Container practice2-chekhov-rag-app-1  Recreated
+ Container practice2-chekhov-rag-db-1  Waiting
+ Container practice2-chekhov-rag-db-1  Healthy
+ Container practice2-chekhov-rag-app-1  Starting
+ Container practice2-chekhov-rag-app-1  Started
+ Container practice2-chekhov-rag-db-1  Waiting
+ Container practice2-chekhov-rag-app-1  Waiting
+ Container practice2-chekhov-rag-app-1  Healthy
+ Container practice2-chekhov-rag-db-1  Healthy

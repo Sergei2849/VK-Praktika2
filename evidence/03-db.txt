@@ -1,0 +1,12 @@
+         path          | chunks 
+-----------------------+--------
+ chekhov.pdf           |    208
+ equipment-policy.docx |      4
+(2 rows)
+
+       indexname       |                                           indexdef                                           
+-----------------------+----------------------------------------------------------------------------------------------
+ chunks_embedding_hnsw | CREATE INDEX chunks_embedding_hnsw ON public.chunks USING hnsw (embedding vector_cosine_ops)
+ chunks_fts_gin        | CREATE INDEX chunks_fts_gin ON public.chunks USING gin (fts)
+(2 rows)
+

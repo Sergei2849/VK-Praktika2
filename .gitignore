@@ -1,0 +1,6 @@
+/data/chekhov.pdf
+.env
+.DS_Store
+__pycache__/
+
+*.drawio.bkp
